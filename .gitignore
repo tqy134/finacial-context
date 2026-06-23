@@ -1,0 +1,13 @@
+# MCP server (local only, not for upload)
+mcp-server/
+
+# Claude settings (contains tokens and local paths)
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
